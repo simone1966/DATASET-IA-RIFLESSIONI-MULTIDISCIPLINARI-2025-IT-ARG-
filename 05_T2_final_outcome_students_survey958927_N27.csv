@@ -1,0 +1,47 @@
+survey_id,cohort,timepoint,question_code,question_text,response_option,count,total_n,percentage
+958927,Studenti_CCI_Olivos,T2,A1,Quanto hai ampliato la tua conoscenza sull'IA grazie a questo progetto?,Nessun miglioramento (1),0,27,0.0
+958927,Studenti_CCI_Olivos,T2,A1,Quanto hai ampliato la tua conoscenza sull'IA grazie a questo progetto?,Miglioramento limitato (2),4,27,14.81
+958927,Studenti_CCI_Olivos,T2,A1,Quanto hai ampliato la tua conoscenza sull'IA grazie a questo progetto?,Miglioramento moderato (3),15,27,55.56
+958927,Studenti_CCI_Olivos,T2,A1,Quanto hai ampliato la tua conoscenza sull'IA grazie a questo progetto?,Miglioramento significativo (4),8,27,29.63
+958927,Studenti_CCI_Olivos,T2,A2,Qual è il tuo attuale interesse nell'apprendere di più sull'IA?,Nessun interesse (1),0,27,0.0
+958927,Studenti_CCI_Olivos,T2,A2,Qual è il tuo attuale interesse nell'apprendere di più sull'IA?,Interesse basso (2),6,27,22.22
+958927,Studenti_CCI_Olivos,T2,A2,Qual è il tuo attuale interesse nell'apprendere di più sull'IA?,Interesse medio (3),13,27,48.15
+958927,Studenti_CCI_Olivos,T2,A2,Qual è il tuo attuale interesse nell'apprendere di più sull'IA?,Interesse alto (4),8,27,29.63
+958927,Studenti_CCI_Olivos,T2,A3,In che misura pensi che l'IA influenzi la tua vita quotidiana dopo aver partecipato al progetto?,Per niente (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A3,In che misura pensi che l'IA influenzi la tua vita quotidiana dopo aver partecipato al progetto?,Poco (2),6,27,22.22
+958927,Studenti_CCI_Olivos,T2,A3,In che misura pensi che l'IA influenzi la tua vita quotidiana dopo aver partecipato al progetto?,Moderatamente (3),14,27,51.85
+958927,Studenti_CCI_Olivos,T2,A3,In che misura pensi che l'IA influenzi la tua vita quotidiana dopo aver partecipato al progetto?,Molto (4),6,27,22.22
+958927,Studenti_CCI_Olivos,T2,A4,Quanto ritieni importante avere una comprensione critica delle implicazioni etiche dell'IA?,Per niente importante (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A4,Quanto ritieni importante avere una comprensione critica delle implicazioni etiche dell'IA?,Poco importante (2),4,27,14.81
+958927,Studenti_CCI_Olivos,T2,A4,Quanto ritieni importante avere una comprensione critica delle implicazioni etiche dell'IA?,Moderatamente importante (3),14,27,51.85
+958927,Studenti_CCI_Olivos,T2,A4,Quanto ritieni importante avere una comprensione critica delle implicazioni etiche dell'IA?,Molto importante (4),8,27,29.63
+958927,Studenti_CCI_Olivos,T2,A5,Hai trovato utili le attività di gruppo nel contesto del progetto?,Per niente utili (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A5,Hai trovato utili le attività di gruppo nel contesto del progetto?,Poco utili (2),3,27,11.11
+958927,Studenti_CCI_Olivos,T2,A5,Hai trovato utili le attività di gruppo nel contesto del progetto?,Moderatamente utili (3),14,27,51.85
+958927,Studenti_CCI_Olivos,T2,A5,Hai trovato utili le attività di gruppo nel contesto del progetto?,Molto utili (4),9,27,33.33
+958927,Studenti_CCI_Olivos,T2,A6,Qual è la tua opinione sulla multidisciplinarità nell'analisi dell'IA?,Non utile (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A6,Qual è la tua opinione sulla multidisciplinarità nell'analisi dell'IA?,Poco utile (2),4,27,14.81
+958927,Studenti_CCI_Olivos,T2,A6,Qual è la tua opinione sulla multidisciplinarità nell'analisi dell'IA?,Moderatamente utile (3),16,27,59.26
+958927,Studenti_CCI_Olivos,T2,A6,Qual è la tua opinione sulla multidisciplinarità nell'analisi dell'IA?,Molto utile (4),6,27,22.22
+958927,Studenti_CCI_Olivos,T2,A7,Quanto sei soddisfatto dell'esperienza complessiva del progetto?,Per niente soddisfatto (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A7,Quanto sei soddisfatto dell'esperienza complessiva del progetto?,Poco soddisfatto (2),3,27,11.11
+958927,Studenti_CCI_Olivos,T2,A7,Quanto sei soddisfatto dell'esperienza complessiva del progetto?,Moderatamente soddisfatto (3),13,27,48.15
+958927,Studenti_CCI_Olivos,T2,A7,Quanto sei soddisfatto dell'esperienza complessiva del progetto?,Molto soddisfatto (4),10,27,37.04
+958927,Studenti_CCI_Olivos,T2,A8,In che misura il progetto ha soddisfatto le tue aspettative iniziali?,Per niente (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A8,In che misura il progetto ha soddisfatto le tue aspettative iniziali?,Poco (2),4,27,14.81
+958927,Studenti_CCI_Olivos,T2,A8,In che misura il progetto ha soddisfatto le tue aspettative iniziali?,Moderatamente (3),15,27,55.56
+958927,Studenti_CCI_Olivos,T2,A8,In che misura il progetto ha soddisfatto le tue aspettative iniziali?,Molto (4),7,27,25.93
+958927,Studenti_CCI_Olivos,T2,A9,Quanto ritieni che il progetto ti abbia fornito competenze utili per il futuro?,Per niente utili (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A9,Quanto ritieni che il progetto ti abbia fornito competenze utili per il futuro?,Poco utili (2),7,27,25.93
+958927,Studenti_CCI_Olivos,T2,A9,Quanto ritieni che il progetto ti abbia fornito competenze utili per il futuro?,Moderatamente utili (3),13,27,48.15
+958927,Studenti_CCI_Olivos,T2,A9,Quanto ritieni che il progetto ti abbia fornito competenze utili per il futuro?,Molto utili (4),6,27,22.22
+958927,Studenti_CCI_Olivos,T2,A10,Raccomanderesti questo progetto ad altri studenti?,Assolutamente no (1),1,27,3.7
+958927,Studenti_CCI_Olivos,T2,A10,Raccomanderesti questo progetto ad altri studenti?,Probabilmente no (2),3,27,11.11
+958927,Studenti_CCI_Olivos,T2,A10,Raccomanderesti questo progetto ad altri studenti?,Probabilmente sì (3),12,27,44.44
+958927,Studenti_CCI_Olivos,T2,A10,Raccomanderesti questo progetto ad altri studenti?,Assolutamente sì (4),11,27,40.74
+958927,Studenti_CCI_Olivos,T2,A11,Sesso,Femmina (F),14,27,51.85
+958927,Studenti_CCI_Olivos,T2,A11,Sesso,Maschio (M),11,27,40.74
+958927,Studenti_CCI_Olivos,T2,A11,Sesso,Nessuna risposta,2,27,7.41
+958927,Studenti_CCI_Olivos,T2,A12,Classe frequentata,III anno (o I anno per il Liceo classico),16,27,59.26
+958927,Studenti_CCI_Olivos,T2,A12,Classe frequentata,IV anno (o II anno per il Liceo classico),0,27,0.0
+958927,Studenti_CCI_Olivos,T2,A12,Classe frequentata,V anno (o III anno per il Liceo classico),11,27,40.74

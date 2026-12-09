@@ -1,0 +1,82 @@
+{
+  "title": "Intelligenza Artificiale: Riflessioni Multidisciplinari (Italia–Argentina, Edizione 2025) – Dataset Longitudinale e Corpus Qualitativo di Open Science e Citizen Science",
+  "upload_type": "dataset",
+  "publication_date": "2025-11-19",
+  "creators": [
+    {
+      "name": "Paratore, Simone Gabriele",
+      "affiliation": "Dipartimento di Scienze Politiche e Giuridiche (SCIPOG), Università degli Studi di Messina (U.Op. Ricerca SPG)",
+      "orcid": ""
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Restuccia, Sergio",
+      "type": "ProjectManager",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Baldi, Alessio",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Carbone, Silvia",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Labadessa, Paola",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Galletta, Antonino",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "La Rosa, Emanuele",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Tommasini, Maria Francesca",
+      "type": "Other",
+      "affiliation": "Università degli Studi di Messina"
+    },
+    {
+      "name": "Tomei, Gabriela",
+      "type": "Other",
+      "affiliation": "Centro Culturale Italiano (CCI) - Olivos, Buenos Aires"
+    },
+    {
+      "name": "Di Giacomo, Ileana",
+      "type": "Other",
+      "affiliation": "Centro Culturale Italiano (CCI) - Olivos, Buenos Aires"
+    }
+  ],
+  "description": "Dataset FAIR-compliant e pseudonimizzato relativo all'edizione transnazionale Italia-Argentina (2025) del progetto di Open Science e Citizen Science 'Intelligenza Artificiale: Riflessioni Multidisciplinari' (Prot. UniME n. 0157545 del 19/11/2025; Lettera di Intenti Prot. n. 42539 del 21/03/2025), promosso dal Dipartimento di Scienze Politiche e Giuridiche (SCIPOG) dell'Università degli Studi di Messina in collaborazione con il Centro Culturale Italiano (CCI) di Olivos, Buenos Aires (Argentina). Il pacchetto comprende: (1) rilevazione baseline T0 sugli studenti partecipanti (Indagine LimeSurvey 844266, N=28); (2) rilevazione esogena T0 sulla comunità civile di Buenos Aires - Secondo Anello di Espansione (Indagine LimeSurvey 958973, N=37, incluse variabili socio-demografiche anonimizzate); (3) valutazioni cognitive intermedie T1 su 6 laboratori tematici multidisciplinari; (4) corpus qualitativo pseudonimizzato di 60 riflessioni scritte degli studenti; (5) rilevazione finale T2 di outcome e soddisfazione (Indagine LimeSurvey 958927, N=27).",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Artificial Intelligence",
+    "AI Literacy",
+    "Citizen Science",
+    "Open Science",
+    "Third Mission",
+    "Digital Divide",
+    "Algorithmic Governance",
+    "Italy-Argentina Cooperation",
+    "Natural Language Processing",
+    "Multidisciplinary Education"
+  ],
+  "language": "ita",
+  "related_identifiers": [
+    {
+      "identifier": "Prot. UniME n. 0157545 del 19/11/2025",
+      "relation": "isSupplementTo",
+      "scheme": "other"
+    }
+  ]
+}

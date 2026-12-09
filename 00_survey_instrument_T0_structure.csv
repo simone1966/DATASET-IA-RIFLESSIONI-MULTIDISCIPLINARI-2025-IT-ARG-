@@ -1,0 +1,7 @@
+item_code,question_text,likert_scale_options
+Q1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Nessuna conoscenza | Conoscenza limitata | Conoscenza moderata | Conoscenza approfondita
+Q2,Qual è il tuo interesse nell'apprendere di più sull'IA?,Nessun interesse | Interesse basso | Interesse medio | Interesse alto
+Q3,In che misura pensi che l'IA influenzi la tua vita quotidiana?,Per niente | Poco | Moderatamente | Molto
+Q4,Quanto ritieni importante avere una comprensione critica delle implicazioni etiche dell'IA?,Per niente importante | Poco importante | Moderatamente importante | Molto importante
+Q5,Hai mai partecipato a un'attività di gruppo su un argomento tecnologico?,Mai | Raramente | Spesso | Sempre
+Q6,Qual è la tua opinione sulla multidisciplinarità nell'analisi dell'IA?,Non utile | Poco utile | Moderatamente utile | Molto utile

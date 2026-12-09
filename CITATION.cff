@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or research protocol, please cite it as below."
+type: dataset
+title: "Intelligenza Artificiale: Riflessioni Multidisciplinari (Italia–Argentina, Edizione 2025) – Dataset Longitudinale e Corpus Qualitativo di Open Science e Citizen Science"
+authors:
+  - family-names: "Paratore"
+    given-names: "Simone Gabriele"
+    affiliation: "Dipartimento di Scienze Politiche e Giuridiche (SCIPOG), Università degli Studi di Messina"
+date-released: 2025-11-19
+license: CC-BY-4.0
+keywords:
+  - Artificial Intelligence
+  - AI Literacy
+  - Citizen Science
+  - Open Science
+  - Third Mission
+  - Digital Divide
+  - Algorithmic Governance
+  - Italy-Argentina Cooperation
+  - Natural Language Processing

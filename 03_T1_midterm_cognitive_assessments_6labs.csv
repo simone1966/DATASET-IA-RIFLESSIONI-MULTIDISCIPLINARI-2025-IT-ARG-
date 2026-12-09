@@ -1,0 +1,25 @@
+laboratory_id,laboratory_title,respondents_n,mean_score_out_of_4,mean_completion_time,question_id,question_text,correct_answer,correct_count,correct_percentage
+Lab 1,"Proprietà intellettuale, opera e creatività nell'età dell'IA Generativa",22,3.0,03:44,Q1,"Nella storia del diritto, tecnologia e arte hanno mai incrociato le loro strade?","Molte volte, da sempre",14,63.64
+Lab 1,"Proprietà intellettuale, opera e creatività nell'età dell'IA Generativa",22,3.0,03:44,Q2,"Ad oggi, un'opera generata da un sistema di IA è tutelabile dal nostro diritto d'autore?",Sì in ragione e nei limiti dell'intervento umano apprestato alla realizzazione dell'opera,15,68.18
+Lab 1,"Proprietà intellettuale, opera e creatività nell'età dell'IA Generativa",22,3.0,03:44,Q3,Esistono legislazioni che offrono tutela ai computer-generated works?,Sì numerosi Paesi,16,72.73
+Lab 1,"Proprietà intellettuale, opera e creatività nell'età dell'IA Generativa",22,3.0,03:44,Q4,È auspicabile la realizzazione di riforma integrale del diritto d'autore nel prossimo futuro?,Sì è auspicabile ma siamo ancora lontani da un progetto analogo,20,90.91
+Lab 2,IA e Disuguaglianze Sociali,29,3.3,02:14,Q1,Fino ad ora l'automazione ha impattato i 'blue collar'. Con questo termine vengono indicati:,I lavoratori in industria,23,79.31
+Lab 2,IA e Disuguaglianze Sociali,29,3.3,02:14,Q2,"Uno dei rischi principali dell'IA è la sua tendenza a perpetuare i pregiudizi, chiamati anche:",Bias,26,89.66
+Lab 2,IA e Disuguaglianze Sociali,29,3.3,02:14,Q3,Che tipologie di bias relativi all'IA abbiamo trattato durante il corso:,"Genere, etnia, classe sociale, età",23,79.31
+Lab 2,IA e Disuguaglianze Sociali,29,3.3,02:14,Q4,Quale delle seguenti affermazioni è vera (competenze digitali giovani italiani 2023):,"Il 58,5% dei giovani italiani tra 16 e 29 anni nel 2023 aveva competenze digitali almeno di base",24,82.76
+Lab 3,Linguaggio e Intelligenza Artificiale,30,3.5,01:59,Q1,Cosa si intende per 'elaborazione del linguaggio naturale (NLP)'?,La capacità della macchina di comprendere e comunicare mediante un linguaggio assimilato a quello umano,28,93.33
+Lab 3,Linguaggio e Intelligenza Artificiale,30,3.5,01:59,Q2,Quale tra le seguenti affermazioni è falsa:,L'IA si basa solo su dati reali e autentici,26,86.67
+Lab 3,Linguaggio e Intelligenza Artificiale,30,3.5,01:59,Q3,'Scrivi un'e-mail di invito ad una festa di compleanno' è un prompt:,Breve e vago,24,80.0
+Lab 3,Linguaggio e Intelligenza Artificiale,30,3.5,01:59,Q4,La Traduzione Automatica Neurale:,Non necessita di una fase di post-editing [item invertito/risposta corretta selezionata],28,93.33
+Lab 4,Ingegneria IA - From Zero to AI Hero,27,3.1,01:38,Q1,Cosa serve all'intelligenza artificiale per imparare con l'apprendimento supervisionato?,Dati con risposte già conosciute,26,96.3
+Lab 4,Ingegneria IA - From Zero to AI Hero,27,3.1,01:38,Q2,Cosa fa l'IA nell'apprendimento non supervisionato?,Cerca da sola schemi e gruppi nei dati,25,92.59
+Lab 4,Ingegneria IA - From Zero to AI Hero,27,3.1,01:38,Q3,Come impara un'IA con l'apprendimento per rinforzo?,Provando e ricevendo premi o penalità,15,55.56
+Lab 4,Ingegneria IA - From Zero to AI Hero,27,3.1,01:38,Q4,Cosa può fare l'IA generativa?,"Creare testi, immagini o musica nuovi",18,66.67
+Lab 5,L'Intelligenza Artificiale e il Diritto,27,3.4,01:43,Q1,L'intelligenza artificiale:,Presenta rischi e vantaggi,26,96.3
+Lab 5,L'Intelligenza Artificiale e il Diritto,27,3.4,01:43,Q2,Il Regolamento europeo in materia di intelligenza artificiale (AI Act):,Adotta un approccio risk-based,23,85.19
+Lab 5,L'Intelligenza Artificiale e il Diritto,27,3.4,01:43,Q3,Un robot potrebbe essere direttamente responsabile dei reati che commette?,No mai,21,77.78
+Lab 5,L'Intelligenza Artificiale e il Diritto,27,3.4,01:43,Q4,Prima dello sviluppo dell'intelligenza artificiale (disinformazione):,"Esisteva, ma aveva minori possibilità di raggiungere un numero significativo di persone",23,85.19
+Lab 6,Implicazioni legali nell'IA: Gli smart contract,29,3.3,02:15,Q1,I computer in modo autonomo possono stipulare contratti validi e vincolanti?,Sì,22,75.86
+Lab 6,Implicazioni legali nell'IA: Gli smart contract,29,3.3,02:15,Q2,Quanti tipi di smart contract sono ipotizzabili?,"Smart contract con funzione strumentale, esecutiva e costitutiva",23,79.31
+Lab 6,Implicazioni legali nell'IA: Gli smart contract,29,3.3,02:15,Q3,La sottoscrizione elettronica certifica il consenso prestato dalle parti?,Sì ma nel caso in cui la sottoscrizione non avvenga secondo i dettami normativi il suo valore è degradato,25,86.21
+Lab 6,Implicazioni legali nell'IA: Gli smart contract,29,3.3,02:15,Q4,Cosa è la funzione Kill?,È un comando che permette di interrompere un processo,27,93.1

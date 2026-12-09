@@ -1,0 +1,55 @@
+survey_id,cohort,timepoint,question_code,question_text,response_option,count,total_n,percentage
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A02,Titolo di studio,Educazione Secondaria (AO01),20,37,54.05
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A02,Titolo di studio,Educazione Terziaria (AO02),7,37,18.92
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A02,Titolo di studio,Educazione Universitaria (AO03),10,37,27.03
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Nessuna conoscenza (1),3,37,8.11
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza limitata (2),14,37,37.84
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza moderata (3),19,37,51.35
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza approfondita (4),1,37,2.7
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, frequentemente (più di una volta al giorno)",11,37,29.73
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, occasionalmente (qualche volta a settimana o al mese)",16,37,43.24
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, raramente (solo una o due volte)",3,37,8.11
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"No, non credo di aver mai interagito con l'AI",7,37,18.92
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Molto positiva, penso che porterà molti benefici",7,37,18.92
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Abbastanza positiva, con alcune riserve",15,37,40.54
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,Neutrale o incerta,10,37,27.03
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Abbastanza negativa, ho delle preoccupazioni",3,37,8.11
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Molto negativa, penso che porterà più danni che benefici",2,37,5.41
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A4_SQ001,Principali vantaggi dell'IA (multi-risposta),Automazione di compiti ripetitivi e noiosi,14,37,37.84
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A4_SQ002,Principali vantaggi dell'IA (multi-risposta),Miglioramento dell'efficienza e della produttività,22,37,59.46
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A4_SQ003,Principali vantaggi dell'IA (multi-risposta),Sviluppo di nuove tecnologie e soluzioni innovative,13,37,35.14
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A4_SQ004,Principali vantaggi dell'IA (multi-risposta),Miglioramento della comunicazione e dell'accesso all'informazione,5,37,13.51
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A4_SQ005,Principali vantaggi dell'IA (multi-risposta),Nessun vantaggio significativo,2,37,5.41
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ001,Principali preoccupazioni riguardo all'IA (multi-risposta),Perdita di posti di lavoro a causa dell'automazione,19,37,51.35
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ002,Principali preoccupazioni riguardo all'IA (multi-risposta),Rischi per la privacy e la sicurezza dei dati,15,37,40.54
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ003,Principali preoccupazioni riguardo all'IA (multi-risposta),Possibile uso improprio dell'AI (es. armi autonome),9,37,24.32
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ004,Principali preoccupazioni riguardo all'IA (multi-risposta),Difficoltà nel controllo e nella comprensione delle decisioni prese dall'AI,5,37,13.51
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ005,Principali preoccupazioni riguardo all'IA (multi-risposta),Aumento delle disuguaglianze sociali,7,37,18.92
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A5_SQ006,Principali preoccupazioni riguardo all'IA (multi-risposta),Nessuna preoccupazione significativa,1,37,2.7
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"Sì, molto significativo",10,37,27.03
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"Sì, abbastanza significativo",15,37,40.54
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,Probabilmente non molto significativo,9,37,24.32
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"No, per niente significativo",1,37,2.7
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,Non so,2,37,5.41
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=25),Nel mio percorso di studi e nella mia carriera professionale,13,25,52.0
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=25),Nella mia vita quotidiana e nel mio tempo libero,8,25,32.0
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=25),Nelle mie relazioni sociali,1,25,4.0
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=25),In tutti gli aspetti della mia vita,3,25,12.0
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, molte applicazioni in diversi settori",11,37,29.73
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, alcune applicazioni in settori specifici",13,37,35.14
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, ma solo applicazioni generiche",8,37,21.62
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"No, non mi vengono in mente applicazioni specifiche",5,37,13.51
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A9,Ti piacerebbe imparare di più sull'IA?,"Sì, molto",15,37,40.54
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A9,Ti piacerebbe imparare di più sull'IA?,"Sì, un po'",13,37,35.14
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A9,Ti piacerebbe imparare di più sull'IA?,Forse,7,37,18.92
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A9,Ti piacerebbe imparare di più sull'IA?,"No, non sono interessato/a",2,37,5.41
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Creando molti nuovi tipi di lavoro,4,37,10.81
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Causando la perdita di molti posti di lavoro esistenti,14,37,37.84
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Cambiando il modo in cui vengono svolti molti lavori,14,37,37.84
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Non avrà un impatto significativo sul mondo del lavoro,1,37,2.7
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Non so,4,37,10.81
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Sì, assolutamente necessario",18,37,48.65
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Probabilmente sì, è importante considerare la regolamentazione",13,37,35.14
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,Non sono sicuro/a,4,37,10.81
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Probabilmente no, lo sviluppo dovrebbe essere libero",1,37,2.7
+958973,Secondo_Anello_Comunita_Civile_ARG,T0_Ext,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"No, non credo sia necessario",1,37,2.7

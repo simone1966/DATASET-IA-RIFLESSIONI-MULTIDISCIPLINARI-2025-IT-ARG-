@@ -1,0 +1,38 @@
+record_id,age,occupation_raw,occupation_cluster
+2,57,professore,Highly Skilled / Academic
+3,16,non ho,Student
+4,16,studente,Student
+6,16,studente,Student
+7,16,Studente,Student
+8,15,studente,Student
+9,16,studente,Student
+10,16,Studente,Student
+12,16,Studente,Student
+13,16,Studente,Student
+14,16,Studente,Student
+15,16,Studente,Student
+16,16,studiante,Student
+18,16,Studente,Student
+19,16,studente (typo: studioç+),Student
+20,16,studente,Student
+23,16,studente,Student
+25,56,Filmmaker,Highly Skilled / Academic
+28,33,Mamá,Low/Mid Skilled / Homemaker
+34,15,Studentessa,Student
+35,45,Disegno imagine e souno,Highly Skilled / Academic
+36,74,Psicologa,Highly Skilled / Academic
+37,44,Profesor letras,Highly Skilled / Academic
+38,46,docente,Highly Skilled / Academic
+40,46,Traduttrice,Highly Skilled / Academic
+46,55,Autista,Low/Mid Skilled / Homemaker
+47,46,Elettricista,Low/Mid Skilled / Homemaker
+48,38,Emplegatto,Low/Mid Skilled / Homemaker
+49,39,Avvocato,Highly Skilled / Academic
+50,71,laburante,Low/Mid Skilled / Homemaker
+51,63,Contabile,Highly Skilled / Academic
+52,45,Operaio edile,Low/Mid Skilled / Homemaker
+53,31,Funzionario di banca,Low/Mid Skilled / Homemaker
+54,69,docente,Highly Skilled / Academic
+55,32,commesso,Low/Mid Skilled / Homemaker
+56,44,casera,Low/Mid Skilled / Homemaker
+57,29,ingegnere,Highly Skilled / Academic

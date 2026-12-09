@@ -1,0 +1,52 @@
+survey_id,cohort,timepoint,question_code,question_text,response_option,count,total_n,percentage
+844266,Studenti_CCI_Olivos,T0,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Nessuna conoscenza,1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza limitata,10,28,35.71
+844266,Studenti_CCI_Olivos,T0,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza moderata,13,28,46.43
+844266,Studenti_CCI_Olivos,T0,A1,Quanto conoscevi l'IA prima di iniziare questo progetto?,Conoscenza approfondita,4,28,14.29
+844266,Studenti_CCI_Olivos,T0,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, frequentemente (più di una volta al giorno)",5,28,17.86
+844266,Studenti_CCI_Olivos,T0,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, occasionalmente (qualche volta a settimana o al mese)",21,28,75.0
+844266,Studenti_CCI_Olivos,T0,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"Sì, raramente (solo una o due volte)",1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A2,Hai mai interagito con qualche forma di Intelligenza Artificiale?,"No, non credo di aver mai interagito con l'AI",1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Molto positiva, penso che porterà molti benefici",4,28,14.29
+844266,Studenti_CCI_Olivos,T0,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Abbastanza positiva, con alcune riserve",14,28,50.0
+844266,Studenti_CCI_Olivos,T0,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,Neutrale o incerta,8,28,28.57
+844266,Studenti_CCI_Olivos,T0,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Abbastanza negativa, ho delle preoccupazioni",2,28,7.14
+844266,Studenti_CCI_Olivos,T0,A3,Qual è la tua opinione generale sull'Intelligenza Artificiale?,"Molto negativa, penso che porterà più danni che benefici",0,28,0.0
+844266,Studenti_CCI_Olivos,T0,A4_SQ001,Principali vantaggi dell'IA (multi-risposta),Automazione di compiti ripetitivi e noiosi,12,28,42.86
+844266,Studenti_CCI_Olivos,T0,A4_SQ002,Principali vantaggi dell'IA (multi-risposta),Miglioramento dell'efficienza e della produttività,13,28,46.43
+844266,Studenti_CCI_Olivos,T0,A4_SQ003,Principali vantaggi dell'IA (multi-risposta),Sviluppo di nuove tecnologie e soluzioni innovative,14,28,50.0
+844266,Studenti_CCI_Olivos,T0,A4_SQ004,Principali vantaggi dell'IA (multi-risposta),Miglioramento della comunicazione e dell'accesso all'informazione,7,28,25.0
+844266,Studenti_CCI_Olivos,T0,A4_SQ005,Principali vantaggi dell'IA (multi-risposta),Nessun vantaggio significativo,1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A5_SQ001,Principali preoccupazioni riguardo all'IA (multi-risposta),Perdita di posti di lavoro a causa dell'automazione,13,28,46.43
+844266,Studenti_CCI_Olivos,T0,A5_SQ002,Principali preoccupazioni riguardo all'IA (multi-risposta),Rischi per la privacy e la sicurezza dei dati,12,28,42.86
+844266,Studenti_CCI_Olivos,T0,A5_SQ003,Principali preoccupazioni riguardo all'IA (multi-risposta),Possibile uso improprio dell'AI (es. armi autonome),11,28,39.29
+844266,Studenti_CCI_Olivos,T0,A5_SQ004,Principali preoccupazioni riguardo all'IA (multi-risposta),Difficoltà nel controllo e nella comprensione delle decisioni prese dall'AI,9,28,32.14
+844266,Studenti_CCI_Olivos,T0,A5_SQ005,Principali preoccupazioni riguardo all'IA (multi-risposta),Aumento delle disuguaglianze sociali,2,28,7.14
+844266,Studenti_CCI_Olivos,T0,A5_SQ006,Principali preoccupazioni riguardo all'IA (multi-risposta),Nessuna preoccupazione significativa,1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"Sì, molto significativo",10,28,35.71
+844266,Studenti_CCI_Olivos,T0,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"Sì, abbastanza significativo",13,28,46.43
+844266,Studenti_CCI_Olivos,T0,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,Probabilmente non molto significativo,5,28,17.86
+844266,Studenti_CCI_Olivos,T0,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,"No, per niente significativo",0,28,0.0
+844266,Studenti_CCI_Olivos,T0,A6,Pensi che l'IA avrà un impatto significativo sul tuo futuro?,Non so,0,28,0.0
+844266,Studenti_CCI_Olivos,T0,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=23),Nel mio percorso di studi e nella mia carriera professionale,13,23,56.52
+844266,Studenti_CCI_Olivos,T0,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=23),Nella mia vita quotidiana e nel mio tempo libero,6,23,26.09
+844266,Studenti_CCI_Olivos,T0,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=23),Nelle mie relazioni sociali,0,23,0.0
+844266,Studenti_CCI_Olivos,T0,A7,In che modo pensi che l'IA influenzerà il tuo futuro? (N=23),In tutti gli aspetti della mia vita,4,23,17.39
+844266,Studenti_CCI_Olivos,T0,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, molte applicazioni in diversi settori",8,28,28.57
+844266,Studenti_CCI_Olivos,T0,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, alcune applicazioni in settori specifici",11,28,39.29
+844266,Studenti_CCI_Olivos,T0,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"Sì, ma solo applicazioni generiche",7,28,25.0
+844266,Studenti_CCI_Olivos,T0,A8,Hai visto o sentito parlare di applicazioni specifiche dell'IA?,"No, non mi vengono in mente applicazioni specifiche",2,28,7.14
+844266,Studenti_CCI_Olivos,T0,A9,Ti piacerebbe imparare di più sull'IA?,"Sì, molto",10,28,35.71
+844266,Studenti_CCI_Olivos,T0,A9,Ti piacerebbe imparare di più sull'IA?,"Sì, un po'",9,28,32.14
+844266,Studenti_CCI_Olivos,T0,A9,Ti piacerebbe imparare di più sull'IA?,Forse,7,28,25.0
+844266,Studenti_CCI_Olivos,T0,A9,Ti piacerebbe imparare di più sull'IA?,"No, non sono interessato/a",2,28,7.14
+844266,Studenti_CCI_Olivos,T0,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Creando molti nuovi tipi di lavoro,5,28,17.86
+844266,Studenti_CCI_Olivos,T0,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Causando la perdita di molti posti di lavoro esistenti,7,28,25.0
+844266,Studenti_CCI_Olivos,T0,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Cambiando il modo in cui vengono svolti molti lavori,13,28,46.43
+844266,Studenti_CCI_Olivos,T0,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Non avrà un impatto significativo sul mondo del lavoro,1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A10,Come pensi che l'IA potrebbe influenzare il mondo del lavoro in futuro?,Non so,2,28,7.14
+844266,Studenti_CCI_Olivos,T0,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Sì, assolutamente necessario",7,28,25.0
+844266,Studenti_CCI_Olivos,T0,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Probabilmente sì, è importante considerare la regolamentazione",17,28,60.71
+844266,Studenti_CCI_Olivos,T0,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,Non sono sicuro/a,3,28,10.71
+844266,Studenti_CCI_Olivos,T0,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"Probabilmente no, lo sviluppo dovrebbe essere libero",1,28,3.57
+844266,Studenti_CCI_Olivos,T0,A11,Credi che ci debbano essere delle regole per controllare lo sviluppo e l'utilizzo dell'IA?,"No, non credo sia necessario",0,28,0.0
